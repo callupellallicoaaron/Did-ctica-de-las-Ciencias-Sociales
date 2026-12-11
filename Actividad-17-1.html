@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sesión de Aprendizaje - Personal Social</title>
+    <!-- Tailwind CSS para estilos modernos y responsivos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans (títulos) e Inter (lectura limpia) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Configuración general de tipografía y fondo de pantalla */
+        body {
+            background-color: #e2e8f0;
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 20px 20px;
+            font-family: 'Inter', Arial, sans-serif;
+            font-size: 10.5pt;
+            line-height: 1.5;
+            color: #1e293b;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        h1, h2, h3, th {
+            font-family: 'Plus Jakarta Sans', 'Inter', Arial, sans-serif;
+        }
+
+        /* Contenedor principal simulando hoja A4 */
+        .a4-container {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 18mm 18mm 20mm 18mm;
+            margin: 2rem auto 3rem auto;
+            background: #ffffff;
+            border-radius: 6px;
+            box-shadow: 0 20px 35px -10px rgba(15, 23, 42, 0.15), 0 4px 12px -2px rgba(15, 23, 42, 0.06);
+            border-top: 6px solid #0e7490;
+        }
+
+        /* Estilo uniforme para encabezados de sección */
+        .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 1.05rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: #0f172a;
+            border-left: 4px solid #0e7490;
+            padding-left: 0.75rem;
+            padding-top: 0.15rem;
+            padding-bottom: 0.15rem;
+            margin-bottom: 0.85rem;
+            background: linear-gradient(90deg, #f0f9ff 0%, rgba(255, 255, 255, 0) 85%);
+        }
+
+        /* Tablas académicas estilizadas */
+        .academic-table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid #cbd5e1;
+        }
+
+        .academic-table thead tr {
+            background-color: #0f3d56;
+            color: #ffffff;
+        }
+
+        .academic-table th {
+            border: 1px solid #0c3145;
+            padding: 0.6rem 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+
+        .academic-table td {
+            border: 1px solid #cbd5e1;
+            padding: 0.65rem 0.7rem;
+            vertical-align: top;
+        }
+
+        .academic-table tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        /* Reglas específicas para impresión y exportación a PDF */
+        @media print {
+            @page {
+                size: A4;
+                margin: 14mm;
+            }
+            body {
+                background: #ffffff;
+                background-image: none;
+            }
+            .a4-container {
+                width: 100%;
+                min-height: auto;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                border-radius: 0;
+                border-top: none;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .break-before-page {
+                page-break-before: always;
+                break-before: page;
+            }
+            tr {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="a4-container">
+        <!-- Encabezado y Título principal -->
+        <header class="text-center pb-5 mb-7 border-b-2 border-slate-200">
+            <h1 class="text-xl font-extrabold uppercase tracking-wide text-[#0f3d56] mb-2">
+                Sesión de Aprendizaje — Área de Personal Social
+            </h1>
+            <div class="w-20 h-1 bg-[#0e7490] mx-auto rounded-full mb-3"></div>
+            <h2 class="text-base font-bold text-slate-700 leading-snug max-w-2xl mx-auto">
+                “Elaboramos acuerdos para solucionar conflictos y convivir en armonía”
+            </h2>
+        </header>
+
+        <!-- I. DATOS INFORMATIVOS -->
+        <section class="mb-6">
+            <h2 class="section-title">I. Datos Informativos</h2>
+            <div class="bg-slate-50 border border-slate-200 rounded-lg px-5 py-4">
+                <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-800 marker:text-[#0e7490]">
+                    <li><span class="font-bold text-slate-900">Institución Educativa:</span> I.E.P. "Cristo Te Ama"</li>
+                    <li><span class="font-bold text-slate-900">Nivel y Grado:</span> Educación Primaria – 5.° Grado (Ciclo V)</li>
+                    <li><span class="font-bold text-slate-900">Área Curricular:</span> Personal Social</li>
+                    <li><span class="font-bold text-slate-900">Temática:</span> Construcción consensuada de acuerdos de convivencia y resolución pacífica de conflictos</li>
+                    <li><span class="font-bold text-slate-900">Duración:</span> 90 minutos</li>
+                    <li>
+                        <span class="font-bold text-slate-900">Docentes (Equipo):</span>
+                        <ul class="list-disc ml-6 mt-1 space-y-0.5 marker:text-slate-400">
+                            <li>Callupe Llallico, Aaron Sixto</li>
+                            <li>Espinoza Soto, Rocio Grace</li>
+                            <li>Inga Moreno, Estefany Yeraldin</li>
+                            <li>Sánchez Verastegui, Ruth Ester</li>
+                        </ul>
+                    </li>
+                    <li><span class="font-bold text-slate-900">Fecha:</span> 10 de diciembre de 2026</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- II. PROPÓSITO DE APRENDIZAJE -->
+        <section class="mb-6">
+            <h2 class="section-title">II. Propósito de Aprendizaje</h2>
+            <div class="rounded-lg overflow-hidden border border-slate-300">
+                <table class="academic-table text-sm border-none">
+                    <thead>
+                        <tr>
+                            <th class="uppercase text-center w-1/3">¿QUÉ?</th>
+                            <th class="uppercase text-center w-1/3">¿CÓMO?</th>
+                            <th class="uppercase text-center w-1/3">¿PARA QUÉ?</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="text-justify leading-relaxed">
+                                Analizar las causas de los conflictos escolares y construir acuerdos de convivencia consensuados, considerando los deberes y derechos de todos los compañeros.
+                            </td>
+                            <td class="text-center leading-relaxed">
+                                Mediante el análisis de casos cotidianos del recreo, la lectura informativa sobre los derechos del niño, el diálogo respetuoso y la participación activa en una asamblea de aula.
+                            </td>
+                            <td class="text-center leading-relaxed">
+                                Para resolver los desacuerdos de manera pacífica y justa, asumiendo compromisos viables que fortalezcan la convivencia democrática y armoniosa en el aula y el recreo.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- III. SITUACIÓN SIGNIFICATIVA -->
+        <section class="mb-6">
+            <h2 class="section-title">III. Situación Significativa</h2>
+            <div class="bg-[#f0f9ff]/60 border border-sky-200/80 border-l-4 border-l-[#0e7490] rounded-r-lg px-5 py-4 text-sm text-slate-800 space-y-2.5 text-justify">
+                <p>En el aula de 5.° grado de la I.E.P. "Cristo Te Ama", los estudiantes conocen teóricamente las normas de convivencia; sin embargo, durante el recreo y el trabajo grupal persisten conflictos cotidianos: un grupo suele ocupar toda la cancha de fútbol excluyendo a otros compañeros, no se respetan los acuerdos establecidos y las diferencias se resuelven mediante discusiones. Esta situación evidencia la necesidad de fortalecer la deliberación democrática, el respeto a los derechos de todos y la construcción consensuada de acuerdos viables para convivir en armonía.</p>
+                <p class="font-semibold text-[#0f3d56]">
+                    Reto: ¿Qué causas originan estos conflictos en el recreo y qué acuerdos podemos consensuar y cumplir para garantizar el respeto y la participación de todos?
+                </p>
+            </div>
+        </section>
+
+        <!-- IV. COMPETENCIAS, CRITERIOS Y EVIDENCIAS DE APRENDIZAJE -->
+        <section class="mb-6">
+            <h2 class="section-title">IV. Competencias, Criterios y Evidencias de Aprendizaje</h2>
+            <div class="rounded-lg overflow-hidden border border-slate-300">
+                <table class="academic-table text-xs border-none">
+                    <thead>
+                        <tr>
+                            <th class="uppercase text-center w-[24%]">Competencias y Capacidades del Área</th>
+                            <th class="uppercase text-center w-[20%]">Desempeños</th>
+                            <th class="uppercase text-center w-[26%]">Criterios de Evaluación</th>
+                            <th class="uppercase text-center w-[18%]">Evidencia de Aprendizaje</th>
+                            <th class="uppercase text-center w-[12%]">Instrumento de Evaluación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="text-left">
+                                <p class="font-bold text-[#0f3d56] mb-1.5">Convive y participa democráticamente en la búsqueda del bien común.</p>
+                                <p class="font-semibold text-slate-800 mb-1">Capacidades:</p>
+                                <ul class="list-disc pl-3.5 space-y-1 marker:text-[#0e7490]">
+                                    <li>Interactúa con todas las personas.</li>
+                                    <li>Construye normas y asume acuerdos y leyes.</li>
+                                    <li>Maneja conflictos de manera constructiva.</li>
+                                    <li>Delibera sobre asuntos públicos.</li>
+                                    <li>Participa en acciones que promueven el bienestar común.</li>
+                                </ul>
+                            </td>
+                            <td class="text-justify">
+                                Participa en la construcción consensuada de normas de convivencia del aula y del recreo, teniendo en cuenta los deberes y derechos del niño, evalúa su cumplimiento y recurre al diálogo para solucionar conflictos.
+                            </td>
+                            <td>
+                                <ul class="list-disc pl-3.5 space-y-1.5 marker:text-[#0e7490]">
+                                    <li>Identifica las causas de los conflictos que afectan la convivencia en el aula y el recreo.</li>
+                                    <li>Argumenta sus propuestas de acuerdos considerando los derechos y deberes de los compañeros.</li>
+                                    <li>Participa en la construcción de acuerdos mediante el diálogo respetuoso y la búsqueda de consensos.</li>
+                                    <li>Propone acciones viables para promover y evaluar el cumplimiento de los acuerdos.</li>
+                                </ul>
+                            </td>
+                            <td class="text-justify">
+                                Propuesta consensuada de acuerdos de convivencia plasmada en un papelógrafo y participación activa en la asamblea de aula.
+                            </td>
+                            <td class="text-center !align-middle font-semibold text-[#0f3d56]">
+                                Rúbrica analítica
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- V. ENFOQUE TRANSVERSAL -->
+        <section class="mb-6">
+            <h2 class="section-title">V. Enfoque Transversal</h2>
+            <div class="rounded-lg overflow-hidden border border-slate-300">
+                <table class="academic-table text-sm border-none">
+                    <thead>
+                        <tr>
+                            <th class="uppercase text-center w-1/4">Enfoque Transversal</th>
+                            <th class="uppercase text-center w-1/4">Valor</th>
+                            <th class="uppercase text-center w-1/2">Acciones Observables</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold text-center !align-middle text-[#0f3d56]">Enfoque de Derechos</td>
+                            <td class="text-center !align-middle font-medium text-slate-700">Diálogo y concertación</td>
+                            <td class="text-justify">Los estudiantes deliberan, escuchan con respeto las opiniones de sus compañeros y buscan consensos para construir acuerdos que garanticen los derechos y deberes de todos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- VI. SECUENCIA DIDÁCTICA -->
+        <section class="mb-6">
+            <h2 class="section-title">VI. Secuencia Didáctica (Procesos Didácticos de Personal Social)</h2>
+            <div class="rounded-lg overflow-hidden border border-slate-300">
+                <table class="academic-table text-sm border-none">
+                    <thead>
+                        <tr>
+                            <th class="uppercase text-center w-[15%]">Momentos</th>
+                            <th class="uppercase text-center">Actividades y/o Estrategias</th>
+                            <th class="uppercase text-center w-[14%]">Tiempo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- INICIO -->
+                        <tr>
+                            <td class="font-bold text-center !align-middle uppercase text-[#0f3d56] bg-slate-50/70">Inicio</td>
+                            <td class="text-justify">
+                                <ul class="list-disc pl-4 space-y-2 marker:text-[#0e7490]">
+                                    <li><strong class="text-slate-900">Motivación:</strong> Se presenta un caso breve: <em class="text-[#0f3d56]">"En el recreo, un grupo de estudiantes siempre ocupa toda la cancha de fútbol y excluye a otros compañeros que quieren jugar, generando discusiones diarias"</em>.</li>
+                                    <li><strong class="text-slate-900">Saberes previos:</strong> Se dialoga a partir de preguntas: <em class="text-[#0f3d56]">¿Ha ocurrido algo similar en nuestro colegio? ¿Por qué surgen estos conflictos? ¿Cómo solemos resolverlos?</em></li>
+                                    <li><strong class="text-slate-900">Conflicto cognitivo:</strong> <em class="text-[#0f3d56]">¿Basta con saber de memoria las normas de convivencia en un examen para llevarnos bien, o qué necesitamos hacer realmente?</em></li>
+                                    <li><strong class="text-slate-900">Propósito de la sesión:</strong> El docente comunica el propósito: <em class="text-[#0f3d56]">"Hoy deliberaremos y consensuaremos acuerdos de convivencia para solucionar conflictos durante el recreo y promover el respeto mutuo"</em>. Se establecen los acuerdos de la sesión (escuchar sin interrumpir, levantar la mano para opinar y respetar las ideas de los demás).</li>
+                                </ul>
+                            </td>
+                            <td class="text-center !align-middle">
+                                <span class="inline-block px-2.5 py-1 rounded-full text-xs font-bold bg-sky-50 text-[#0f3d56] border border-sky-200 whitespace-nowrap">15 min</span>
+                            </td>
+                        </tr>
+
+                        <!-- DESARROLLO -->
+                        <tr>
+                            <td class="font-bold text-center !align-middle uppercase text-[#0f3d56] bg-slate-50/70">Desarrollo</td>
+                            <td class="text-justify space-y-3">
+                                <div>
+                                    <p class="font-bold text-[#0f3d56] mb-1">1. Problematización</p>
+                                    <ul class="list-disc pl-4 space-y-1.5 marker:text-[#0e7490]">
+                                        <li>En grupos de 4 o 5 integrantes, los estudiantes identifican dos conflictos frecuentes que ocurren durante el recreo o el trabajo en aula y analizan cuáles son sus causas y a quiénes afectan.</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-[#0f3d56] mb-1">2. Análisis de información</p>
+                                    <ul class="list-disc pl-4 space-y-1.5 marker:text-[#0e7490]">
+                                        <li>Se entrega una ficha informativa breve sobre los derechos de los niños al juego, al buen trato y a la participación, así como estrategias de resolución pacífica de conflictos (escucha activa, empatía y negociación).</li>
+                                        <li>Los equipos relacionan la lectura con los conflictos identificados previamente y responden: <em class="text-[#0f3d56]">¿Qué derechos se vulneran cuando excluimos a un compañero o discutimos sin escucharnos?</em></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-[#0f3d56] mb-1">3. Toma de decisiones / Acuerdos (Asamblea de aula)</p>
+                                    <ul class="list-disc pl-4 space-y-1.5 marker:text-[#0e7490]">
+                                        <li>Cada equipo redacta 2 propuestas de acuerdos viables para mejorar la convivencia en el recreo, acompañadas de una acción concreta para asegurar que se cumplan (por ejemplo, rotar el uso de la cancha o designar mediadores).</li>
+                                        <li>Se realiza una <strong>asamblea de aula</strong>: cada equipo expone y argumenta sus propuestas. Los demás estudiantes opinan, sugieren mejoras y, mediante votación y consenso, eligen los 5 acuerdos definitivos del salón.</li>
+                                        <li>Todos los estudiantes copian los acuerdos consensuados en un papelógrafo visible y colocan su firma como señal de compromiso.</li>
+                                    </ul>
+                                </div>
+                            </td>
+                            <td class="text-center !align-middle">
+                                <span class="inline-block px-2.5 py-1 rounded-full text-xs font-bold bg-sky-50 text-[#0f3d56] border border-sky-200 whitespace-nowrap">60 min</span>
+                            </td>
+                        </tr>
+
+                        <!-- CIERRE -->
+                        <tr>
+                            <td class="font-bold text-center !align-middle uppercase text-[#0f3d56] bg-slate-50/70">Cierre</td>
+                            <td class="text-justify">
+                                <ul class="list-disc pl-4 space-y-2 marker:text-[#0e7490]">
+                                    <li><strong class="text-slate-900">Metacognición:</strong> Se reflexiona colectivamente mediante las preguntas: <em class="text-[#0f3d56]">¿Qué aprendimos hoy sobre cómo resolver conflictos? ¿Qué fue lo más difícil al ponernos de acuerdo? ¿Cómo sabremos la próxima semana si nuestros acuerdos están funcionando?</em></li>
+                                    <li><strong class="text-slate-900">Retroalimentación formativa y evaluación:</strong> El docente destaca los avances observados durante la asamblea (escucha activa, argumentación basada en derechos), brinda orientaciones específicas a los equipos que tuvieron dificultades para llegar a consensos y aplica la rúbrica analítica.</li>
+                                </ul>
+                            </td>
+                            <td class="text-center !align-middle">
+                                <span class="inline-block px-2.5 py-1 rounded-full text-xs font-bold bg-sky-50 text-[#0f3d56] border border-sky-200 whitespace-nowrap">15 min</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- VII. RECURSOS Y MATERIALES -->
+        <section class="mb-10">
+            <h2 class="section-title">VII. Recursos y Materiales</h2>
+            <div class="bg-slate-50 border border-slate-200 rounded-lg px-5 py-3.5">
+                <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-800 marker:text-[#0e7490]">
+                    <li>Caso impreso sobre conflictos en el recreo.</li>
+                    <li>Ficha informativa sobre los derechos del niño y estrategias de resolución pacífica de conflictos.</li>
+                    <li>Papelógrafos, plumones de colores y cinta adhesiva para los acuerdos consensuados.</li>
+                    <li>Hojas de trabajo y lapiceros.</li>
+                    <li>Rúbrica analítica impresa para el docente.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ANEXO: RÚBRICA ANALÍTICA -->
+        <section class="mb-4 break-before-page">
+            <div class="text-center mb-5 pb-3 border-b border-slate-200">
+                <h2 class="font-extrabold text-lg uppercase tracking-wide text-[#0f3d56]">
+                    Anexo: Rúbrica Analítica (Personal Social)
+                </h2>
+                <div class="w-16 h-1 bg-[#0e7490] mx-auto rounded-full mt-2"></div>
+            </div>
+
+            <div class="bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 mb-4 text-xs text-slate-800 space-y-1">
+                <p><span class="font-bold text-[#0f3d56]">Competencia:</span> Convive y participa democráticamente en la búsqueda del bien común.</p>
+                <p><span class="font-bold text-[#0f3d56]">Evidencia a evaluar:</span> Propuesta consensuada de acuerdos de convivencia en papelógrafo y participación en la asamblea de aula.</p>
+            </div>
+
+            <div class="rounded-lg overflow-hidden border border-slate-300">
+                <table class="academic-table text-xs border-none">
+                    <thead>
+                        <tr>
+                            <th class="text-center uppercase w-[20%]">Criterios de Evaluación</th>
+                            <th class="text-center uppercase w-[20%]">Logro Destacado (AD)</th>
+                            <th class="text-center uppercase w-[20%]">Logro Esperado (A)</th>
+                            <th class="text-center uppercase w-[20%]">En Proceso (B)</th>
+                            <th class="text-center uppercase w-[20%]">En Inicio (C)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold text-[#0f3d56] bg-slate-50/70">
+                                Identificación de causas del conflicto
+                            </td>
+                            <td class="text-justify">
+                                Identifica con claridad las causas y consecuencias de los conflictos en el recreo, explicando cómo afectan a todos los involucrados.
+                            </td>
+                            <td class="text-justify">
+                                Identifica las causas principales de los conflictos que afectan la convivencia en el recreo.
+                            </td>
+                            <td class="text-justify">
+                                Menciona algunos conflictos que ocurren en el recreo, pero tiene dificultad para identificar sus causas.
+                            </td>
+                            <td class="text-justify">
+                                No logra identificar los conflictos ni sus causas, o requiere apoyo constante para hacerlo.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-[#0f3d56] bg-slate-50/70">
+                                Argumentación basada en derechos
+                            </td>
+                            <td class="text-justify">
+                                Argumenta sus propuestas de acuerdos con solidez, relacionándolas explícitamente con los derechos y deberes de los niños.
+                            </td>
+                            <td class="text-justify">
+                                Argumenta sus propuestas considerando los derechos de los integrantes de la comunidad escolar.
+                            </td>
+                            <td class="text-justify">
+                                Presenta propuestas de acuerdos, pero sus argumentos son breves o no consideran los derechos de todos.
+                            </td>
+                            <td class="text-justify">
+                                Propone normas impuestas o sin relación con los derechos y deberes de sus compañeros.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-[#0f3d56] bg-slate-50/70">
+                                Participación y búsqueda de consensos
+                            </td>
+                            <td class="text-justify">
+                                Participa activamente en la asamblea, escucha con empatía, media entre opiniones distintas y facilita el consenso grupal.
+                            </td>
+                            <td class="text-justify">
+                                Participa en la construcción de acuerdos mediante el diálogo respetuoso y la búsqueda de consensos.
+                            </td>
+                            <td class="text-justify">
+                                Participa de forma ocasional en la asamblea o le cuesta aceptar opiniones distintas a las suyas.
+                            </td>
+                            <td class="text-justify">
+                                No participa en el diálogo o interrumpe constantemente impidiendo llegar a acuerdos.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-[#0f3d56] bg-slate-50/70">
+                                Viabilidad y cumplimiento de acuerdos
+                            </td>
+                            <td class="text-justify">
+                                Propone acciones concretas, creativas y viables para promover, monitorear y evaluar el cumplimiento de los acuerdos.
+                            </td>
+                            <td class="text-justify">
+                                Propone acciones viables para promover el cumplimiento de los acuerdos establecidos.
+                            </td>
+                            <td class="text-justify">
+                                Propone acciones muy generales o poco realistas para cumplir los acuerdos.
+                            </td>
+                            <td class="text-justify">
+                                No propone acciones para asegurar el cumplimiento de los acuerdos.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

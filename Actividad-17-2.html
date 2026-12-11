@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación de Evidencia y Retroalimentación Formativa - Personal Social</title>
+    <!-- Tailwind CSS para estilos modernos y responsivos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans (títulos) e Inter (lectura limpia) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Configuración general de tipografía y fondo de pantalla */
+        body {
+            background-color: #e2e8f0;
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 20px 20px;
+            font-family: 'Inter', Arial, sans-serif;
+            font-size: 10.5pt;
+            line-height: 1.5;
+            color: #1e293b;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        h1, h2, h3, th {
+            font-family: 'Plus Jakarta Sans', 'Inter', Arial, sans-serif;
+        }
+
+        /* Contenedor principal simulando hoja A4 */
+        .a4-container {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 18mm 18mm 20mm 18mm;
+            margin: 2rem auto 3rem auto;
+            background: #ffffff;
+            border-radius: 6px;
+            box-shadow: 0 20px 35px -10px rgba(15, 23, 42, 0.15), 0 4px 12px -2px rgba(15, 23, 42, 0.06);
+            border-top: 6px solid #0e7490;
+        }
+
+        /* Estilo uniforme para encabezados de sección */
+        .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 1.05rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: #0f172a;
+            border-left: 4px solid #0e7490;
+            padding-left: 0.75rem;
+            padding-top: 0.15rem;
+            padding-bottom: 0.15rem;
+            margin-bottom: 0.85rem;
+            background: linear-gradient(90deg, #f0f9ff 0%, rgba(255, 255, 255, 0) 85%);
+        }
+
+        /* Tablas académicas estilizadas */
+        .academic-table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid #cbd5e1;
+        }
+
+        .academic-table thead tr {
+            background-color: #0f3d56;
+            color: #ffffff;
+        }
+
+        .academic-table th {
+            border: 1px solid #0c3145;
+            padding: 0.6rem 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+
+        .academic-table td {
+            border: 1px solid #cbd5e1;
+            padding: 0.65rem 0.7rem;
+            vertical-align: top;
+        }
+
+        .academic-table tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        /* Reglas específicas para impresión y exportación a PDF */
+        @media print {
+            @page {
+                size: A4;
+                margin: 14mm;
+            }
+            body {
+                background: #ffffff;
+                background-image: none;
+            }
+            .a4-container {
+                width: 100%;
+                min-height: auto;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                border-radius: 0;
+                border-top: none;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .break-before-page {
+                page-break-before: always;
+                break-before: page;
+            }
+            tr {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="a4-container">
+        <!-- Encabezado y Título principal -->
+        <header class="text-center pb-5 mb-7 border-b-2 border-slate-200">
+            <h1 class="text-xl font-extrabold uppercase tracking-wide text-[#0f3d56] mb-2">
+                Análisis de Evidencia y Retroalimentación Formativa
+            </h1>
+            <div class="w-20 h-1 bg-[#0e7490] mx-auto rounded-full mb-3"></div>
+            <h2 class="text-base font-bold text-slate-700 leading-snug max-w-2xl mx-auto">
+                Sesión: “Elaboramos acuerdos para solucionar conflictos y convivir en armonía” — Personal Social
+            </h2>
+        </header>
+
+        <!-- 1. ROL DEL ESTUDIANTE FICTICIO -->
+        <section class="mb-6">
+            <h2 class="section-title">1. Rol del Estudiante Ficticio</h2>
+            <div class="bg-slate-50 border border-slate-200 rounded-lg px-5 py-4">
+                <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-800 marker:text-[#0e7490]">
+                    <li><span class="font-bold text-slate-900">Nombre:</span> Mateo Quispe</li>
+                    <li><span class="font-bold text-slate-900">Grado:</span> 5.° grado de Primaria (10 años)</li>
+                    <li><span class="font-bold text-slate-900">Actividad de la sesión:</span> Análisis de conflictos en el recreo, elaboración de propuestas de acuerdos en un papelógrafo y participación en la asamblea de aula.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 2. EVIDENCIA DE APRENDIZAJE GENERADA -->
+        <section class="mb-6">
+            <h2 class="section-title">2. Evidencia de Aprendizaje Generada (Con logros y aspectos por mejorar)</h2>
+
+            <!-- A. Producción escrita -->
+            <div class="mb-4">
+                <h3 class="text-sm font-bold text-[#0f3d56] mb-2">A. Producción escrita (Papelógrafo del equipo de Mateo)</h3>
+                <div class="bg-amber-50/50 border border-amber-200 border-l-4 border-l-[#0e7490] rounded-r-lg px-5 py-4 text-sm text-slate-800 space-y-3">
+                    <p class="font-extrabold text-[#0f3d56] uppercase tracking-wide text-center border-b border-amber-200/80 pb-2">
+                        TÍTULO: Nuestros acuerdos para el recreo
+                    </p>
+                    <div>
+                        <p class="font-bold text-slate-900 mb-1">¿Qué problema pasa y por qué?</p>
+                        <p class="text-justify">En el recreo, un grupo siempre llega corriendo primero a la cancha de fútbol, la ocupa toda y no deja jugar a los demás compañeros. Por eso empezamos a discutir y nos molestamos.</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-slate-900 mb-1">Nuestras propuestas de acuerdos:</p>
+                        <ol class="list-decimal pl-5 space-y-1">
+                            <li>Compartir la cancha por turnos: los primeros 15 minutos juega un grupo y los otros 15 minutos juega el otro grupo.</li>
+                            <li>Que la profesora le prohíba jugar fútbol toda la semana al niño que empiece una pelea.</li>
+                        </ol>
+                    </div>
+                    <div>
+                        <p class="font-bold text-slate-900 mb-1">¿Cómo haremos para que se cumplan?</p>
+                        <p>Portándonos bien y haciendo caso siempre.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- B. Actuación observada -->
+            <div>
+                <h3 class="text-sm font-bold text-[#0f3d56] mb-2">B. Actuación observada durante la asamblea de aula</h3>
+                <div class="bg-slate-50 border border-slate-200 rounded-lg px-5 py-3.5 text-sm text-slate-800 text-justify">
+                    <p>Mateo levantó la mano para presentar el papelógrafo de su equipo y leyó sus propuestas con voz clara. Sin embargo, cuando una compañera de otro grupo sugirió mejorar el primer acuerdo agregando un horario pegado en la pared, Mateo respondió: <em class="text-[#0f3d56]">"No, así como lo pusimos nosotros está mejor"</em>. Al final, cuando el salón votó por la idea del horario, aceptó el resultado en silencio y firmó el papelógrafo general.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ANÁLISIS DE LA EVIDENCIA CON EL INSTRUMENTO DE EVALUACIÓN -->
+        <section class="mb-6">
+            <h2 class="section-title">3. Análisis de la Evidencia con el Instrumento de Evaluación (Rúbrica Analítica)</h2>
+            <div class="rounded-lg overflow-hidden border border-slate-300">
+                <table class="academic-table text-xs border-none">
+                    <thead>
+                        <tr>
+                            <th class="uppercase text-center w-[24%]">Criterio de Evaluación</th>
+                            <th class="uppercase text-center w-[20%]">Nivel Alcanzado</th>
+                            <th class="uppercase text-center w-[56%]">Análisis Basado en la Evidencia</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold text-[#0f3d56] bg-slate-50/70">
+                                Identificación de causas del conflicto
+                            </td>
+                            <td class="text-center !align-middle">
+                                <span class="inline-block px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">
+                                    Logro Esperado (A)
+                                </span>
+                            </td>
+                            <td class="text-justify">
+                                Identifica claramente el conflicto (exclusión en la cancha) y su causa principal (un grupo llega primero y ocupa todo el espacio), aunque no profundiza en las consecuencias emocionales para los excluidos.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-[#0f3d56] bg-slate-50/70">
+                                Argumentación basada en derechos
+                            </td>
+                            <td class="text-center !align-middle">
+                                <span class="inline-block px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200">
+                                    En Proceso (B)
+                                </span>
+                            </td>
+                            <td class="text-justify">
+                                Presenta una propuesta justa (turnos de 15 minutos), pero su segunda propuesta es punitiva/impuesta (<em>"prohibir jugar toda la semana"</em>) y no fundamenta sus acuerdos mencionando los derechos o deberes de los niños (como el derecho al juego o al buen trato).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-[#0f3d56] bg-slate-50/70">
+                                Participación y búsqueda de consensos
+                            </td>
+                            <td class="text-center !align-middle">
+                                <span class="inline-block px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200">
+                                    En Proceso (B)
+                                </span>
+                            </td>
+                            <td class="text-justify">
+                                Participa al exponer sus ideas y acepta la votación final, pero le costó escuchar e integrar una opinión distinta a la suya durante el diálogo en la asamblea.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-[#0f3d56] bg-slate-50/70">
+                                Viabilidad y cumplimiento de acuerdos
+                            </td>
+                            <td class="text-center !align-middle">
+                                <span class="inline-block px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200">
+                                    En Proceso (B)
+                                </span>
+                            </td>
+                            <td class="text-justify">
+                                Su propuesta para asegurar el cumplimiento (<em>"portándonos bien y haciendo caso siempre"</em>) es demasiado general y no plantea una acción concreta o verificable (como un encargado o un cuadro de control).
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 4. RETROALIMENTACIÓN FORMATIVA EFECTIVA PARA MATEO -->
+        <section class="mb-4 break-before-page">
+            <h2 class="section-title">4. Retroalimentación Formativa Efectiva para Mateo</h2>
+            <p class="text-xs italic text-slate-600 mb-3">
+                (Elaborada bajo los criterios de retroalimentación descriptiva, específica, oportuna, centrada en el desempeño y con andamiaje)
+            </p>
+
+            <div class="bg-[#f0f9ff]/60 border border-sky-200/80 border-l-4 border-l-[#0e7490] rounded-r-lg px-6 py-5 text-sm text-slate-800 space-y-3.5 text-justify">
+                <p class="font-bold text-[#0f3d56] text-base">Hola, Mateo:</p>
+
+                <p>He revisado tu papelógrafo y observado tu participación en la asamblea, y quiero destacar dos logros importantes en tu trabajo:</p>
+
+                <ul class="list-disc pl-5 space-y-1.5 marker:text-[#0e7490]">
+                    <li><strong class="text-slate-900">Identificaste con claridad la causa del conflicto</strong> en el recreo al explicar que el problema surge porque un grupo ocupa toda la cancha al llegar primero.</li>
+                    <li><strong class="text-slate-900">Tu primera propuesta de compartir la cancha en turnos de 15 minutos es muy justa y viable</strong>, porque permite que todos puedan jugar.</li>
+                </ul>
+
+                <p>Para que tu trabajo alcance el nivel esperado en los demás criterios, revisemos juntos tres aspectos que podemos mejorar:</p>
+
+                <ol class="list-decimal pl-5 space-y-2.5 marker:font-bold marker:text-[#0f3d56]">
+                    <li>
+                        <strong class="text-slate-900">Sobre la segunda propuesta y los derechos:</strong> Escribiste <em class="text-[#0f3d56]">"que la profesora prohíba jugar toda la semana al que pelee"</em>. Recuerda que nuestros acuerdos deben buscar soluciones pacíficas basadas en los derechos de todos. <strong class="text-[#0f3d56]">¿Qué derecho de los niños se vería afectado si se les prohíbe jugar? En lugar de castigar, ¿cómo podríamos usar el diálogo o un mediador cuando alguien se molesta?</strong>
+                    </li>
+                    <li>
+                        <strong class="text-slate-900">Sobre las acciones para cumplir los acuerdos:</strong> En la última pregunta escribiste <em class="text-[#0f3d56]">"portándonos bien y haciendo caso siempre"</em>. Esa idea es buena, pero es muy general. Para que sea concreta, piensa: <strong class="text-[#0f3d56]">¿Qué herramienta o encargado podríamos tener en el recreo para saber a qué grupo le toca la cancha cada día?</strong> (Por ejemplo, un cronograma pegado en el aula o dos compañeros encargados de avisar el cambio de turno).
+                    </li>
+                    <li>
+                        <strong class="text-slate-900">Sobre el diálogo en la asamblea:</strong> Expusiste tus ideas con mucha claridad; sin embargo, cuando tu compañera propuso agregar un horario, rechazaste su idea de inmediato. En una asamblea, escuchar otras propuestas ayuda a mejorar la nuestra. <strong class="text-[#0f3d56]">La próxima vez, intenta preguntar <em>"¿cómo funcionaría tu idea?"</em> antes de decidir si estás de acuerdo o no.</strong>
+                    </li>
+                </ol>
+
+                <p class="font-semibold text-[#0f3d56] pt-1">
+                    Te invito a reescribir la segunda propuesta y agregar una acción concreta de cumplimiento en tu cuaderno. ¡Vas por muy buen camino!
+                </p>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
